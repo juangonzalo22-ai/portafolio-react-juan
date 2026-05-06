@@ -1,0 +1,66 @@
+/* Botones modernos */
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  transition: 0.25s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #8a2bd6;
+  transform: translateY(-2px);
+}
+
+/* Contenedor general */
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+/* Ajustes de secciones */
+section {
+  text-align: left;
+}
+
+/* Ajustes para imágenes del Hero o secciones */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Tarjetas de proyectos (si las usas) */
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  transition: 0.25s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background: #8a2bd6;
+  transform: translateY(-2px);
+}

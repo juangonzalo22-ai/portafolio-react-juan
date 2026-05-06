@@ -1,0 +1,168 @@
+:root {
+  --bg: #0f1117;
+  --bg-soft: #1a1d26;
+
+  --text: #a1a1aa;
+  --text-h: #ffffff;
+
+  --accent: #a855f7;
+
+  --border: #2a2f3a;
+
+  font-family: "Inter", sans-serif;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* CONTENEDOR PRINCIPAL */
+#root {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+/* TIPOGRAFÍA */
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* SECCIONES */
+section {
+  background: var(--bg-soft);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+section:hover {
+  border-color: var(--accent);
+}
+
+/* ESPACIADO GENERAL */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* BOTONES */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: var(--accent);
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+/* efecto glass */
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: white;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.btn-primary:hover::after {
+  opacity: 0.08;
+}
+
+.btn-secondary {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: rgba(168, 85, 247, 0.1);
+  transform: translateY(-2px);
+}
+
+/* IMÁGENES */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* SCROLL PERSONALIZADO (detalle pro) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.8s ease forwards;
+}

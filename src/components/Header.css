@@ -1,0 +1,57 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 2rem;
+  margin-bottom: 2rem;
+
+  border-radius: 14px;
+
+  transition: 0.3s;
+}
+
+/* efecto cuando haces scroll */
+.header.scrolled {
+  backdrop-filter: blur(12px);
+  background: rgba(15, 17, 23, 0.6);
+  border: 1px solid var(--border);
+}
+
+/* logo */
+.header-logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+/* nav */
+.header-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+/* links */
+.header-nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* hover */
+.header-nav a:hover {
+  color: white;
+  background: rgba(168, 85, 247, 0.1);
+}
+
+/* activo */
+.header-nav a.active {
+  color: white;
+  background: var(--accent);
+}
